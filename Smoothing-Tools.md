@@ -32,3 +32,24 @@ It is recommended to keep values for [Intensity Threshold Multiplier] between 0.
 
 The values for [Blending Radius] are either 1 or 2.
 </p>
+
+***
+
+### MetaFilter:<br>
+
+**Command Syntax**: `//metafilter [Intensity Threshold Multiplier] [Filter Type] [Filter Size] [Sigma]`<br>
+
+**Example**: `//metafilter 1.0 gaussian 5 1.0`<br>
+
+**Permission**: `metaedits.metafilter`<br>
+
+**Description**:<br>
+<p>
+The MetaFilter tool can be used to apply image processing filters such as Gaussian blur, box blur, or sharpen to your selection. These can be used to smooth your selection with a high degree of control.
+
+The Gaussian blur and box blur filters will smooth the selection when applied, while the Sharpen filter will attempt to sharpen the selection, which often results in it getting much rougher depending on the intensity multiplier value used.</p>
+
+**Recommended Presets**:<br>
+`//metafilter gaussian 9 1.25`<br>
+`//metafilter 1.5 sharpen` 2 - 3 times followed by `//metafilter box`<br>
+`//metafilter box`<br>

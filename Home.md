@@ -5,7 +5,7 @@ Can't find what you're looking for? Join the discord at https://discord.gg/cYW8C
 
 ## Versions:
 
-Spigot 1.15.2-1.16.5 -- Requires FastAsyncWorldEdit-1.16.5 version 637 or greater. 
+Spigot 1.15.2-1.17.1 -- Requires FastAsyncWorldEdit-1.17-350 or greater. 
 
 All versions are accessible through my [Patreon](https://www.patreon.com/JayemCeekay)!
 
@@ -16,3 +16,4 @@ All versions are accessible through my [Patreon](https://www.patreon.com/JayemCe
 `metaedits.metablend`<br>
 `metaedits.metasmooth`<br>
 `metaedits.metafilter`<br>
+`metaedits.metasnow`<br>
